@@ -1,0 +1,53 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env/
+fastvenv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Local development
+docker-compose.override.yml
+.DS_Store
+
+# Build artifacts
+dist/
+build/
+*.tar.gz
+
+# Test files
+tests/
+test_*.py
+
+# Documentation
+docs/
+*.md
+!README.md 
